@@ -1,0 +1,19 @@
+# Compiled output and executables
+*.exe
+*.out
+*.o
+*.so
+*.a
+*.dylib
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+
+# OS generated files
+.DS_Store
+
+# Editor directories and files
+.vscode/
+.idea/
